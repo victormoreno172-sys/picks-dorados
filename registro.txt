@@ -1,0 +1,137 @@
+caché al empezar: 978M en 9737 archivos
+16:01:18
+16:19:47
+caché al terminar: 980M en 9737 archivos
+[   2s]   fixtures.csv: 164 filas
+[   2s]   ligas: [('E1', 12), ('SP2', 11), ('E0', 10), ('I1', 10), ('I2', 10), ('SP1', 10), ('D1', 9), ('D2', 9), ('F1', 9), ('F2', 9), ('N1', 9), ('P1', 9)]
+[   2s]   fechas: [('04/12/2026', 20), ('05/12/2026', 88), ('06/12/2026', 46), ('07/12/2026', 10)]
+[   2s]   columnas: ['Div', 'Date', 'Time', 'HomeTeam', 'AwayTeam', 'Referee', 'B365H', 'B365D', 'B365A', 'BFDH', 'BFDD', 'BFDA']
+[   2s] Preparando predicciones desde 2026-12-06 (7 días)...
+[   3s]   MLS: 1074 partidos de historial
+[   4s]   ARG: 659 partidos de historial
+[   4s]   BRA: 551 partidos de historial
+[   5s]   SAU: 420 partidos de historial
+[   6s]   calendario ESPN SP1: 10 partidos (20 nombres aprendidos)
+[   7s]   calendario ESPN SP2: 14 partidos (21 nombres aprendidos)
+[   7s]   calendario ESPN E0: 5 partidos (20 nombres aprendidos)
+[   7s]   calendario ESPN E1: 21 partidos (23 nombres aprendidos), sin traducir: ['Queens Park Rangers - Watford', 'Queens Park Rangers - Wolverhampton Wanderers']
+[   8s]   calendario ESPN I1: 8 partidos (20 nombres aprendidos)
+[   8s]   calendario ESPN D1: 8 partidos (18 nombres aprendidos)
+[   9s]   calendario ESPN F1: 8 partidos (18 nombres aprendidos)
+[   9s]   calendario ESPN N1: 3 partidos (18 nombres aprendidos)
+[  10s]   calendario ESPN P1: 9 partidos (16 nombres aprendidos)
+[  10s]   2026-12-06: 33 partidos
+[  11s]   cuotas Winamax: 4 créditos gastados hoy, quedan ~304.0
+[  11s]   sondeo de mercados Winamax (guardado): soccer_spain_la_liga: Winamax no da mercados extra | soccer_epl: Winamax no da mercados extra | basketball_nba: Winamax no da mercados extra
+[  11s]   cuotas Winamax: 172 partidos con cuotas
+[  16s]   2026-12-07: 9 partidos
+[  17s]   2026-12-08: 7 partidos
+[  17s]   2026-12-09: 8 partidos
+[  17s]   2026-12-10: 3 partidos
+[  17s]   2026-12-11: 10 partidos
+[  18s]   2026-12-12: 43 partidos
+[ 172s]   europa: 624 partidos en el calendario, 54 próximos
+[ 173s]   equipos sin emparejar (102): ?:~aek larnaca, ?:~alashkert, ?:~aluminij, ?:~amrun spartans, ?:~apollon limassol, ?:~ararat armenia, ?:~atert bissen, ?:~atletic d escaldes, ?:~auda kekava, ?:~bate borisov, ?:~beitar jerusalem, ?:~bravo, ?:~caernarfon town, ?:~coleraine, ?:~connah s quay nomads, ?:~cska 1948, ?:~cska sofia, ?:~dac 1904 dunajska streda, ?:~debrecen, ?:~decic, ?:~differdange 03, ?:~dila gori, ?:~dinamo city, ?:~dinamo tbilisi, ?:~drita, ?:~dukagjini, ?:~egnatia, ?:~elbasani, ?:~elimai semey, ?:~europa, ?:~flora tallinn, ?:~floriana, ?:~glentoran, ?:~gyori eto, ?:~hajduk split, ?:~hapoel be er sheva, ?:~hapoel tel aviv, ?:~hb torshavn, ?:~hegelmann, ?:~hradec kralove, ?:~iberia 1999, ?:~inter d escaldes, ?:~jablonec, ?:~kauno zalgiris, ?:~koper, ?:~la fiorita, ?:~levadia tallinn, ?:~levski sofia, ?:~liepaja, ?:~linfield, ?:~lnz cherkasy, ?:~malisheva, ?:~marsaxlokk, ?:~maxline vitebsk, ?:~milsami orhei, ?:~mondorf les bains, ?:~mornar, ?:~neftci pfk, ?:~nomme kalju, ?:~nsi runavik, ?:~pafos, ?:~paide linnameeskond, ?:~paks, ?:~panevezys, ?:~partizan, ?:~pen y bont, ?:~petrocub hincesti, ?:~petrovac, ?:~polissya zhytomyr, ?:~pyunik yerevan, ?:~rapid vienna, ?:~riga, ?:~rijeka, ?:~sabah baku, ?:~santa coloma, ?:~sarajevo, ?:~shkendija, ?:~sileks, ?:~st joseph s, ?:~stjarnan, ?:~sutjeska, ?:~tobol, ?:~torpedo kutaisi, ?:~torreense, ?:~tre fiori, ?:~una strassen, ?:~universitatea cluj, ?:~universitatea craiova, ?:~valletta, ?:~valur, ?:~varazdin, ?:~vardar, ?:~velez mostar, ?:~vestri, ?:~vikingur gota, ?:~vllaznia shkoder, ?:~vojvodina, ?:~zalgiris vilnius, ?:~zeleznicar pancevo, ?:~zilina, ?:~zimbru chisinau, ?:~zir
+[ 174s]   modelo europeo: 655 equipos, 48 ligas, 20733 partidos, ventaja local en Europa 1.33x
+[ 174s]   nivel de las ligas: E0 +1.47, X-HUN +0.97, SP1 +0.96, I1 +0.95, D1 +0.93, F1 +0.79, E1 +0.57, X-CRO +0.57, B1 +0.46, X-CZE +0.41, N1 +0.36, P1 +0.33, X-CYP +0.31, X-ISR +0.30, D2 +0.26, SP2 +0.25, X-AZE +0.22, T1 +0.20, DNK +0.13, X-UKR +0.13, POL +0.10, X-SVN +0.06, X-LVA +0.01, X-SRB -0.01, NOR -0.02, I2 -0.03, AUT -0.11, F2 -0.11, G1 -0.15, SWE -0.19, X-BLR -0.20, SC0 -0.25, SWZ -0.27, X-BUL -0.27, X-KOS -0.28, X-BIH -0.29, X-KAZ -0.34, X-ARM -0.36, IRL -0.43, X-ISL -0.46, X-SVK -0.49, X-? -0.54, ROU -0.68, FIN -0.82, X-WAL -0.84, X-FRO -1.09, X-MDA -1.10, X-NIR -1.42
+[ 174s]     UCL Manchester United -> Man United | RB Leipzig -> RB Leipzig
+[ 174s]     UCL Aston Villa -> Aston Villa | Paris Saint-Germain -> Paris SG
+[ 174s]     UCL Bayern Munich -> Bayern Munich | Slavia Prague -> ~slavia praha
+[ 174s]     UCL Napoli -> Napoli | Club Brugge -> Club Brugge
+[ 174s]     UCL Roma -> Roma | Sporting CP -> Sp Lisbon
+[ 174s]     UCL Barcelona -> Barcelona | Manchester City -> Man City
+[ 174s]     UCL Villarreal -> Villarreal | Sabah Baku -> ~sabah baku
+[ 174s]     UCL AEK Athens -> AEK | Galatasaray -> Galatasaray
+[ 174s]     UCL Viking -> Viking | Feyenoord -> Feyenoord
+[ 174s]     UCL Liverpool -> Liverpool | Porto -> Porto
+[ 174s]     UCL Arsenal -> Arsenal | Real Madrid -> Real Madrid
+[ 174s]     UCL Lens -> Lens | Bodø/Glimt -> Bodo/Glimt
+[ 174s]     UCL Borussia Dortmund -> Dortmund | Inter Milan -> Inter
+[ 174s]     UCL Stuttgart -> Stuttgart | Lille -> Lille
+[ 174s]     UCL PSV Eindhoven -> PSV Eindhoven | Atlético Madrid -> Ath Madrid
+[ 174s]     UCL Real Betis -> Betis | Como -> Como
+[ 174s]     UCL Slovan Bratislava -> ~slovan bratislava | Shakhtar Donetsk -> ~shakhtar donetsk
+[ 174s]     UCL LASK -> LASK | Fenerbahçe -> Fenerbahce
+[ 174s]     UEL Bournemouth -> Bournemouth | Viktoria Plzeň -> ~viktoria plzen
+[ 174s]     UEL Lyon -> Lyon | Union Saint-Gilloise -> St. Gilloise
+[ 174s]     UEL Marseille -> Marseille | Celta Vigo -> Celta
+[ 174s]     UEL Rennes -> Rennes | Dinamo Zagreb -> ~dinamo zagreb
+[ 174s]     UEL Bayer Leverkusen -> Leverkusen | Beşiktaş -> Besiktas
+[ 174s]     UEL AZ Alkmaar -> AZ Alkmaar | Sturm Graz -> Sturm Graz
+[ 174s]     UEL Benfica -> Benfica | OFI -> OFI Crete
+[ 174s]     UEL Jagiellonia Białystok -> Jagiellonia | Crystal Palace -> Crystal Palace
+[ 174s]     UEL Lech Poznań -> Lech Poznan | Ferencváros -> ~ferencvarosi tc
+[ 174s]     UEL AC Milan -> Milan | Sunderland -> Sunderland
+[ 174s]     UEL Real Sociedad -> Sociedad | Torreense -> ~torreense
+[ 174s]     UEL Anderlecht -> Anderlecht | Hoffenheim -> Hoffenheim
+[ 174s]     UEL Hapoel Be'er Sheva -> ~hapoel be er sheva | Juventus -> Juventus
+[ 174s]     UEL Red Bull Salzburg -> Salzburg | Sparta Prague -> ~sparta praha
+[ 174s]     UEL Levski Sofia -> ~levski sofia | Lillestrøm -> Lillestrom
+[ 174s]     UEL Omonia Nicosia -> ~omonia nikosia | Celtic -> Celtic
+[ 174s]     UEL Ararat-Armenia -> ~ararat armenia | NEC Nijmegen -> Nijmegen
+[ 174s]     UEL Celje -> ~celje | Olympiacos -> Olympiakos
+[ 174s]     UECL Brighton and Hove Albion -> Brighton | Monaco -> Monaco
+[ 174s]     UECL Freiburg -> Freiburg | Panathinaikos -> Panathinaikos
+[ 174s]     UECL Heart of Midlothian -> Hearts | Borac Banja Luka -> ~borac banja luka
+[ 174s]     UECL Brann -> Brann | Braga -> Sp Braga
+[ 174s]     UECL FC Copenhagen -> FC Copenhagen | Lugano -> Lugano
+[ 174s]     UECL AGF Aarhus -> Aarhus | Twente -> Twente
+[ 174s]     UECL Getafe -> Getafe | Inter Club d'Escaldes -> ~inter d escaldes
+[ 174s]     UECL Hajduk Split -> ~hajduk split | FC Nordsjælland -> Nordsjaelland
+[ 174s]     UECL Kairat Almaty -> ~kairat | Universitatea Craiova -> ~universitatea craiova
+[ 174s]     UECL Lincoln Red Imps -> Lincoln | FC Midtjylland -> Midtjylland
+[ 174s]     UECL Sint-Truiden -> St Truiden | Ajax -> Ajax
+[ 174s]     UECL Trabzonspor -> Trabzonspor | Jablonec -> ~jablonec
+[ 174s]     UECL Thun -> Thun | Gent -> Gent
+[ 174s]     UECL KuPS -> KuPS | CSKA Sofia -> ~cska sofia
+[ 174s]     UECL Mjällby -> Mjallby | Pafos -> ~pafos
+[ 174s]     UECL Egnatia -> ~egnatia | Kauno Žalgiris -> ~kauno zalgiris
+[ 174s]     UECL Iberia 1999 -> ~iberia 1999 | Crvena Zvezda -> ~crvena zvezda
+[ 174s]     UECL Riga FC -> ~riga | Atalanta -> Atalanta
+[ 175s]   sin datos suficientes: Real Sociedad - Torreense
+[ 175s]   sin datos suficientes: Getafe - Inter Club d'Escaldes
+[ 175s]   sin datos suficientes: Trabzonspor - Jablonec
+[ 175s]   sin datos suficientes: Mjällby - Pafos
+[ 175s]   sin datos suficientes: Riga FC - Atalanta
+[ 175s]   NBA: 1751 partidos, 28 próximos
+[ 175s]   modelo baloncesto NBA: 33 equipos, 1647 partidos, dispersión margen 14.9, total 20.1
+[ 175s]     sin datos suficientes: TBD - TBD
+[1063s]   baloncesto europeo: 3569 partidos, 88 próximos
+[1063s]   modelo baloncesto ABA/ACB/BBL/BCL/BSL/EC/EL/GBL/LBA/LKL/LNB: 155 equipos, 3331 partidos, dispersión margen 12.5, total 17.6
+[1063s]     sin datos suficientes: SK Slavia Prague ERA NBK - Bilbao Basket
+[1064s]   ATP: 3891 partidos de historial, 0 próximos
+[1065s]   WTA: 6644 partidos de historial, 2 próximos
+[1065s]   modelo tenis: 887 jugadores, 6644 partidos
+[1067s]   CS2: 6554 partidos de historial (2 nuevos)
+[1067s]   CS2: ejemplo de cuotas en bo3.gg: {"path": "https://thunderpick.io/match/3133113", "team_1": {"name": "G2", "coeff": 1.52, "active": true, "team_id": 793, "max_coeff": 1.55, "aggrement_score": 0.77}, "team_2": {"name": "Ninjas in Pyjamas", "coeff": 2.35, "active": true, "team_id": 785, "max_coeff": 2.35, "aggrement_score": 0.23}, "p
+[1067s]   CS2: 4 partidos de nivel S/A en los próximos 7 días
+[1067s]   modelo esports: 587 equipos, 6544 series
+[1070s]   VAL: 3390 partidos de historial (1 nuevos)
+[1070s]   VAL: ejemplo de cuotas en bo3.gg: {"path": "https://thunderpick.io/match/3131961", "team_1": {"name": "2GAME Esports", "coeff": 1.2, "active": true, "team_id": 10171, "max_coeff": 1.21, "aggrement_score": 0.5}, "team_2": {"name": "Elevate", "coeff": 3.88, "active": true, "team_id": 7764, "max_coeff": 3.88, "aggrement_score": 0.5}, "
+[1070s]   VAL: 7 partidos de nivel S/A en los próximos 7 días
+[1070s]   modelo esports: 515 equipos, 3384 series
+[1072s]     pocos datos (pronóstico prudente): Team Secret x BOOM Esports - Xipto Esports
+[1072s]     pocos datos (pronóstico prudente): Fancy United - M&M
+[1074s]   LOL: 3952 partidos de historial (0 nuevos)
+[1074s]   LOL: 0 partidos de nivel S/A en los próximos 7 días
+[1074s]   partidos ya empezados recuperados de la versión anterior: 18
+[1080s]   fichas de basket europeo, tenis y esports: 67
+[1080s]   fichas: 125 partidos con escudos y estadio, 72 con detalle, 20 clasificaciones
+[1080s]   resultados de ESPN para lo pendiente: 25 de 183
+[1080s]   historial: 116 partidos corregidos, 0 descartados sin resultado
+[1080s]   historial: 268 partidos guardados o actualizados
+[1080s]   resultados recuperados de días anteriores: quedan 57 sin resultado
+[1080s]   resultados guardados para los desafíos: 581
+[1081s] App generada en /home/runner/work/picks-dorados/picks-dorados/web/index.html
+[1081s] [16:19:19] ligas
+[1085s]   europa: 2 cruces sorteados añadidos (365Scores)
+[1087s]   knvb: 4 cruces sorteados añadidos (365Scores)
+[1105s]   escudos: 399 encontrados en TheSportsDB
+[1105s]   ligas: 56 competiciones con clasificación y calendario
+[1106s]   ranking mundial: 347
+[1106s]   ranking VLR: 129
+[1108s]   ranking mundial: 58
+[1108s]   ranking ATP: 150
+[1109s]   ranking WTA: 150
+[1109s]   posiciones: 205 partidos con la clasificación de sus equipos
+[1109s] App generada en /home/runner/work/picks-dorados/picks-dorados/web/index.html
