@@ -1,0 +1,101 @@
+caché al empezar: 1.1G en 10202 archivos
+17:50:03
+17:55:59
+caché al terminar: 1.1G en 10202 archivos
+[   1s]   fixtures.csv: 184 filas
+[   1s]   ligas: [('E1', 12), ('E2', 12), ('E3', 12), ('SP2', 11), ('E0', 10), ('I1', 10), ('I2', 10), ('SP1', 10), ('B1', 9), ('D1', 9), ('D2', 9), ('F1', 9)]
+[   1s]   fechas: [('10/12/2026', 1), ('11/12/2026', 17), ('12/12/2026', 103), ('13/12/2026', 54), ('14/12/2026', 9)]
+[   1s]   columnas: ['Div', 'Date', 'Time', 'HomeTeam', 'AwayTeam', 'Referee', 'B365H', 'B365D', 'B365A', 'BFDH', 'BFDD', 'BFDA']
+[   1s] Preparando predicciones desde 2026-12-12 (7 días)...
+[   1s]   MLS: 1077 partidos de historial
+[   1s]   ARG: 661 partidos de historial
+[   2s]   BRA: 551 partidos de historial
+[   2s]   SAU: 427 partidos de historial
+[   2s]   calendario ESPN SP1: 8 partidos (20 nombres aprendidos)
+[   2s]   calendario ESPN SP2: 9 partidos (22 nombres aprendidos)
+[   2s]   calendario ESPN E0: 10 partidos (20 nombres aprendidos)
+[   2s]   calendario ESPN E1: 9 partidos (24 nombres aprendidos)
+[   2s]   calendario ESPN I1: 10 partidos (20 nombres aprendidos)
+[   2s]   calendario ESPN D1: 9 partidos (18 nombres aprendidos)
+[   2s]   calendario ESPN F1: 8 partidos (18 nombres aprendidos)
+[   2s]   calendario ESPN N1: 9 partidos (18 nombres aprendidos)
+[   2s]   calendario ESPN P1: 8 partidos (17 nombres aprendidos)
+[   2s]   2026-12-12: 44 partidos
+[   3s]   cuotas Winamax: 3 créditos gastados hoy, quedan ~113.0
+[   3s]   sondeo de mercados Winamax (guardado): soccer_spain_la_liga: Winamax no da mercados extra | soccer_epl: Winamax no da mercados extra | basketball_nba: Winamax no da mercados extra
+[   3s]   cuotas Winamax: 174 partidos con cuotas
+[   7s]   2026-12-13: 36 partidos
+[   9s]   2026-12-14: 6 partidos
+[   9s]   aviso cuotas: Hull - Tottenham no cuadran con el modelo (parecen al revés), se ignoran
+[   9s]   2026-12-15: 2 partidos
+[   9s]   2026-12-16: 3 partidos
+[   9s]   2026-12-17: 2 partidos
+[   9s]   2026-12-18: 8 partidos
+[  10s]   sin historial suficiente: TBD Home - TBD Away
+[  27s]   europa: 624 partidos en el calendario, 18 próximos
+[  28s]   equipos sin emparejar (102): ?:~aek larnaca, ?:~alashkert, ?:~aluminij, ?:~amrun spartans, ?:~apollon limassol, ?:~ararat armenia, ?:~atert bissen, ?:~atletic d escaldes, ?:~auda kekava, ?:~bate borisov, ?:~beitar jerusalem, ?:~bravo, ?:~caernarfon town, ?:~coleraine, ?:~connah s quay nomads, ?:~cska 1948, ?:~cska sofia, ?:~dac 1904 dunajska streda, ?:~debrecen, ?:~decic, ?:~differdange 03, ?:~dila gori, ?:~dinamo city, ?:~dinamo tbilisi, ?:~drita, ?:~dukagjini, ?:~egnatia, ?:~elbasani, ?:~elimai semey, ?:~europa, ?:~flora tallinn, ?:~floriana, ?:~glentoran, ?:~gyori eto, ?:~hajduk split, ?:~hapoel be er sheva, ?:~hapoel tel aviv, ?:~hb torshavn, ?:~hegelmann, ?:~hradec kralove, ?:~iberia 1999, ?:~inter d escaldes, ?:~jablonec, ?:~kauno zalgiris, ?:~koper, ?:~la fiorita, ?:~levadia tallinn, ?:~levski sofia, ?:~liepaja, ?:~linfield, ?:~lnz cherkasy, ?:~malisheva, ?:~marsaxlokk, ?:~maxline vitebsk, ?:~milsami orhei, ?:~mondorf les bains, ?:~mornar, ?:~neftci pfk, ?:~nomme kalju, ?:~nsi runavik, ?:~pafos, ?:~paide linnameeskond, ?:~paks, ?:~panevezys, ?:~partizan, ?:~pen y bont, ?:~petrocub hincesti, ?:~petrovac, ?:~polissya zhytomyr, ?:~pyunik yerevan, ?:~rapid vienna, ?:~riga, ?:~rijeka, ?:~sabah baku, ?:~santa coloma, ?:~sarajevo, ?:~shkendija, ?:~sileks, ?:~st joseph s, ?:~stjarnan, ?:~sutjeska, ?:~tobol, ?:~torpedo kutaisi, ?:~torreense, ?:~tre fiori, ?:~una strassen, ?:~universitatea cluj, ?:~universitatea craiova, ?:~valletta, ?:~valur, ?:~varazdin, ?:~vardar, ?:~velez mostar, ?:~vestri, ?:~vikingur gota, ?:~vllaznia shkoder, ?:~vojvodina, ?:~zalgiris vilnius, ?:~zeleznicar pancevo, ?:~zilina, ?:~zimbru chisinau, ?:~zir
+[  29s]   modelo europeo: 655 equipos, 48 ligas, 20963 partidos, ventaja local en Europa 1.31x
+[  29s]   nivel de las ligas: E0 +1.40, I1 +0.99, SP1 +0.99, D1 +0.95, X-HUN +0.93, F1 +0.84, X-CZE +0.54, X-CRO +0.53, E1 +0.47, B1 +0.44, P1 +0.38, X-ISR +0.33, D2 +0.31, N1 +0.30, X-CYP +0.29, DNK +0.28, SP2 +0.26, X-UKR +0.23, X-AZE +0.23, T1 +0.17, POL +0.12, X-SVN +0.07, I2 +0.02, NOR +0.01, X-LVA -0.01, X-SRB -0.04, F2 -0.08, AUT -0.12, G1 -0.18, X-BLR -0.21, SC0 -0.22, X-BUL -0.23, SWZ -0.25, SWE -0.26, X-KOS -0.28, X-BIH -0.31, X-ARM -0.36, IRL -0.41, X-ISL -0.48, X-KAZ -0.50, X-? -0.57, X-SVK -0.57, ROU -0.67, FIN -0.83, X-WAL -0.83, X-MDA -1.07, X-FRO -1.11, X-NIR -1.47
+[  29s]     UECL Monaco -> Monaco | Lincoln Red Imps -> Lincoln
+[  29s]     UECL Ajax -> Ajax | Getafe -> Getafe
+[  29s]     UECL Braga -> Sp Braga | Egnatia -> ~egnatia
+[  29s]     UECL FC Midtjylland -> Midtjylland | Hajduk Split -> ~hajduk split
+[  29s]     UECL FC Nordsjælland -> Nordsjaelland | KuPS -> KuPS
+[  29s]     UECL Twente -> Twente | Kairat Almaty -> ~kairat
+[  29s]     UECL Atalanta -> Atalanta | Mjällby -> Mjallby
+[  29s]     UECL Crvena Zvezda -> ~crvena zvezda | Trabzonspor -> Trabzonspor
+[  29s]     UECL Lugano -> Lugano | Sint-Truiden -> St Truiden
+[  29s]     UECL Panathinaikos -> Panathinaikos | Brighton and Hove Albion -> Brighton
+[  29s]     UECL Gent -> Gent | Brann -> Brann
+[  29s]     UECL Universitatea Craiova -> ~universitatea craiova | FC Copenhagen -> FC Copenhagen
+[  29s]     UECL CSKA Sofia -> ~cska sofia | Thun -> Thun
+[  29s]     UECL Jablonec -> ~jablonec | Iberia 1999 -> ~iberia 1999
+[  29s]     UECL Inter Club d'Escaldes -> ~inter d escaldes | AGF Aarhus -> Aarhus
+[  29s]     UECL Borac Banja Luka -> ~borac banja luka | Riga FC -> ~riga
+[  29s]     UECL Pafos -> ~pafos | Heart of Midlothian -> Hearts
+[  29s]     UECL Kauno Žalgiris -> ~kauno zalgiris | Freiburg -> Freiburg
+[  29s]   sin datos suficientes: Jablonec - Iberia 1999
+[  29s]   sin datos suficientes: Inter Club d'Escaldes - AGF Aarhus
+[  29s]   NBA: 1798 partidos, 43 próximos
+[  29s]   modelo baloncesto NBA: 33 equipos, 1675 partidos, dispersión margen 15.1, total 20.0
+[ 322s]   baloncesto europeo: 3667 partidos, 88 próximos
+[ 322s]   modelo baloncesto ABA/ACB/BBL/BCL/BSL/EC/EL/GBL/LBA/LKL/LNB: 155 equipos, 3396 partidos, dispersión margen 12.5, total 17.5
+[ 323s]     sin datos suficientes: Legia Warszawa - Cibona Zagreb
+[ 323s]     sin datos suficientes: BK Pardubice - BC Juventus
+[ 323s]     sin datos suficientes: Falco KC - Antwerp Giants
+[ 323s]   ATP: 3903 partidos de historial, 2 próximos
+[ 323s]   modelo tenis: 501 jugadores, 3903 partidos
+[ 323s]   WTA: 6611 partidos de historial, 0 próximos
+[ 325s]   CS2: 6520 partidos de historial (1 nuevos)
+[ 326s]   CS2: ejemplo de cuotas en bo3.gg: {"path": "https://thunderpick.io/match/3169259", "team_1": {"name": "1w Team", "coeff": 2.3, "active": true, "team_id": 238, "max_coeff": 2.35, "aggrement_score": 0.18}, "team_2": {"name": "G2", "coeff": 1.55, "active": true, "team_id": 793, "max_coeff": 1.55, "aggrement_score": 0.82}, "provider": "
+[ 326s]   CS2: 2 partidos de nivel S/A en los próximos 7 días
+[ 326s]   modelo esports: 587 equipos, 6515 series
+[ 327s]   VAL: 3414 partidos de historial (0 nuevos)
+[ 328s]   VAL: ejemplo de cuotas en bo3.gg: {"path": "https://thunderpick.io/match/3166785", "team_1": {"name": "LOUD", "coeff": 1.54, "active": true, "team_id": 6874, "max_coeff": 1.55, "aggrement_score": 0.9}, "team_2": {"name": "ENVY", "coeff": 2.37, "active": true, "team_id": 7348, "max_coeff": 2.37, "aggrement_score": 0.1}, "provider": "
+[ 328s]   VAL: 9 partidos de nivel S/A en los próximos 7 días
+[ 328s]   modelo esports: 512 equipos, 3408 series
+[ 330s]     pocos datos (pronóstico prudente): 9z Team - Leones
+[ 331s]     pocos datos (pronóstico prudente): FUT Esports - Aurora Gaming
+[ 332s]   LOL: 3942 partidos de historial (0 nuevos)
+[ 332s]   LOL: 0 partidos de nivel S/A en los próximos 7 días
+[ 332s]   partidos ya empezados recuperados de la versión anterior: 11
+[ 339s]   fichas de basket europeo, tenis y esports: 82
+[ 339s]   fichas: 151 partidos con escudos y estadio, 102 con detalle, 20 clasificaciones
+[ 339s]   resultados de ESPN para lo pendiente: 26 de 122
+[ 339s]   historial: 131 partidos corregidos, 0 descartados sin resultado
+[ 339s]   historial: 224 partidos guardados o actualizados
+[ 340s]   resultados recuperados de días anteriores: quedan 49 sin resultado
+[ 340s]   resultados guardados para los desafíos: 553
+[ 340s] App generada en /home/runner/work/picks-dorados/picks-dorados/web/index.html
+[ 340s] [17:55:43] ligas
+[ 341s]   europa: 1 cruces sorteados añadidos (365Scores)
+[ 341s]   knvb: 4 cruces sorteados añadidos (365Scores)
+[ 351s]   escudos: 399 encontrados en TheSportsDB
+[ 351s]   ligas: 49 competiciones con clasificación y calendario
+[ 352s]   ranking mundial: 328
+[ 352s]   ranking VLR: 129
+[ 355s]   ranking mundial: 58
+[ 355s]   ranking ATP: 150
+[ 356s]   ranking WTA: 150
+[ 356s]   posiciones: 242 partidos con la clasificación de sus equipos
+[ 356s] App generada en /home/runner/work/picks-dorados/picks-dorados/web/index.html
