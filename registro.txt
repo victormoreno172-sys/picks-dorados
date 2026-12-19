@@ -1,0 +1,83 @@
+caché al empezar: 1.2G en 10684 archivos
+19:56:28
+19:56:58
+caché al terminar: 1.2G en 10684 archivos
+[   1s]   fixtures.csv: 179 filas
+[   1s]   ligas: [('E1', 12), ('E2', 12), ('E3', 12), ('EC', 12), ('SP2', 11), ('E0', 10), ('I1', 10), ('I2', 10), ('SP1', 10), ('B1', 9), ('D1', 9), ('D2', 9)]
+[   1s]   fechas: [('17/12/2026', 1), ('18/12/2026', 14), ('19/12/2026', 106), ('20/12/2026', 52), ('21/12/2026', 6)]
+[   1s]   columnas: ['Div', 'Date', 'Time', 'HomeTeam', 'AwayTeam', 'Referee', 'B365H', 'B365D', 'B365A', 'BFDH', 'BFDD', 'BFDA']
+[   1s] Preparando predicciones desde 2026-12-19 (7 días)...
+[   1s]   MLS: 1080 partidos de historial
+[   1s]   ARG: 647 partidos de historial
+[   1s]   BRA: 542 partidos de historial
+[   1s]   SAU: 430 partidos de historial
+[   2s]   calendario ESPN SP1: 8 partidos (20 nombres aprendidos)
+[   2s]   calendario ESPN SP2: 9 partidos (22 nombres aprendidos)
+[   2s]   calendario ESPN E0: 6 partidos (20 nombres aprendidos)
+[   2s]   calendario ESPN E1: 0 partidos (23 nombres aprendidos)
+[   2s]   calendario ESPN I1: 7 partidos (20 nombres aprendidos)
+[   2s]   calendario ESPN D1: 4 partidos (18 nombres aprendidos)
+[   2s]   calendario ESPN F1: 0 partidos (18 nombres aprendidos)
+[   2s]   calendario ESPN N1: 7 partidos (18 nombres aprendidos)
+[   2s]   calendario ESPN P1: 9 partidos (18 nombres aprendidos)
+[   2s]   2026-12-19: 38 partidos
+[   4s]   cuotas Winamax: sin presupuesto hoy para soccer_portugal_primeira_liga
+[   4s]   cuotas Winamax: sin presupuesto hoy para soccer_spain_segunda_division
+[   4s]   cuotas Winamax: sin presupuesto hoy para soccer_spain_la_liga
+[   4s]   cuotas Winamax: sin presupuesto hoy para soccer_netherlands_eredivisie
+[   4s]   cuotas Winamax: sin presupuesto hoy para soccer_italy_serie_a
+[   4s]   cuotas Winamax: sin presupuesto hoy para soccer_epl
+[   4s]   cuotas Winamax: sin presupuesto hoy para basketball_euroleague
+[   4s]   cuotas Winamax: sin presupuesto hoy para basketball_nba
+[   4s]   cuotas Winamax: sin presupuesto hoy para soccer_germany_bundesliga
+[   4s]   cuotas Winamax: sin presupuesto hoy para soccer_saudi_arabia_pro_league
+[   4s]   cuotas Winamax: 0 créditos gastados hoy, quedan ~21.0
+[   4s]   sondeo de mercados Winamax (guardado): soccer_spain_la_liga: Winamax no da mercados extra | soccer_epl: Winamax no da mercados extra | basketball_nba: Winamax no da mercados extra
+[   4s]   cuotas Winamax: 51 partidos con cuotas
+[   5s]   2026-12-20: 30 partidos
+[   5s]   2026-12-21: 7 partidos
+[   5s]   2026-12-22: 2 partidos
+[   5s]   2026-12-23: 0 partidos
+[   5s]   2026-12-24: 0 partidos
+[   5s]   2026-12-25: 0 partidos
+[   5s]   europa: 624 partidos en el calendario, 0 próximos
+[   7s]   NBA: 1845 partidos, 45 próximos
+[   7s]   modelo baloncesto NBA: 33 equipos, 1719 partidos, dispersión margen 15.1, total 19.8
+[  16s]   baloncesto europeo: 3747 partidos, 81 próximos
+[  16s]   modelo baloncesto ABA/ACB/BBL/BCL/BSL/EC/EL/GBL/LBA/LKL/LNB: 155 equipos, 3476 partidos, dispersión margen 12.5, total 17.8
+[  16s]     sin datos suficientes: BK Pardubice - Pallacanestro Reggiana
+[  16s]   ATP: 3906 partidos de historial, 0 próximos
+[  16s]   WTA: 6576 partidos de historial, 1 próximos
+[  16s]   modelo tenis: 883 jugadores, 6576 partidos
+[  17s]   CS2: 6641 partidos de historial (0 nuevos)
+[  18s]   CS2: 2 partidos de nivel S/A en los próximos 7 días
+[  18s]   modelo esports: 611 equipos, 6627 series
+[  19s]     pocos datos (pronóstico prudente): TYLOO - 100RA
+[  19s]   VAL: 3385 partidos de historial (0 nuevos)
+[  20s]   VAL: 1 partidos de nivel S/A en los próximos 7 días
+[  20s]   modelo esports: 510 equipos, 3377 series
+[  21s]   LOL: 3936 partidos de historial (0 nuevos)
+[  22s]   LOL: 0 partidos de nivel S/A en los próximos 7 días
+[  22s]   partidos ya empezados recuperados de la versión anterior: 28
+[  22s]   fichas de basket europeo, tenis y esports: 63
+[  22s]   fichas: 114 partidos con escudos y estadio, 102 con detalle, 19 clasificaciones
+[  22s]   resultados de ESPN para lo pendiente: 27 de 73
+[  22s]   historial: 123 partidos corregidos, 0 descartados sin resultado
+[  22s]   historial: 165 partidos guardados o actualizados
+[  23s]   resultados recuperados de días anteriores: quedan 28 sin resultado
+[  23s]   resultados guardados para los desafíos: 496
+[  23s] App generada en /home/runner/work/picks-dorados/picks-dorados/web/index.html
+[  23s] [19:56:51] ligas
+[  23s]   europa: 1 cruces sorteados añadidos (365Scores)
+[  24s]   knvb: 8 cruces sorteados añadidos (365Scores)
+[  24s]   libertadores: 22 cruces sorteados añadidos (365Scores)
+[  24s]   sudamericana: 32 cruces sorteados añadidos (365Scores)
+[  26s]   escudos: 411 encontrados en TheSportsDB
+[  26s]   ligas: 47 competiciones con clasificación y calendario
+[  26s]   ranking mundial: 328
+[  26s]   ranking VLR: 129
+[  30s]   ranking mundial: 58
+[  30s]   ranking ATP: 150
+[  30s]   ranking WTA: 150
+[  30s]   posiciones: 192 partidos con la clasificación de sus equipos
+[  30s] App generada en /home/runner/work/picks-dorados/picks-dorados/web/index.html
