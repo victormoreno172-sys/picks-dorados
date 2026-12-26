@@ -1,0 +1,73 @@
+caché al empezar: 1.2G en 11102 archivos
+15:39:38
+15:58:06
+caché al terminar: 1.2G en 11102 archivos
+[   2s]   fixtures.csv: 96 filas
+[   2s]   ligas: [('E1', 12), ('E2', 12), ('E3', 12), ('EC', 12), ('E0', 10), ('I2', 10), ('B1', 9), ('SC0', 6), ('P1', 4), ('SC1', 3), ('SC2', 3), ('SC3', 3)]
+[   2s]   fechas: [('26/12/2026', 75), ('27/12/2026', 18), ('28/12/2026', 3)]
+[   2s]   columnas: ['Div', 'Date', 'Time', 'HomeTeam', 'AwayTeam', 'Referee', 'B365H', 'B365D', 'B365A', 'BFDH', 'BFDD', 'BFDA']
+[   2s] Preparando predicciones desde 2026-12-26 (7 días)...
+[   3s]   MLS: 1080 partidos de historial
+[   4s]   ARG: 634 partidos de historial
+[   6s]   BRA: 530 partidos de historial
+[   7s]   SAU: 423 partidos de historial
+[   8s]   calendario ESPN SP1: 0 partidos (20 nombres aprendidos)
+[   8s]   calendario ESPN SP2: 0 partidos (22 nombres aprendidos)
+[   9s]   calendario ESPN E0: 20 partidos (20 nombres aprendidos)
+[  10s]   calendario ESPN E1: 34 partidos (24 nombres aprendidos)
+[  11s]   calendario ESPN I1: 0 partidos (20 nombres aprendidos)
+[  12s]   calendario ESPN D1: 0 partidos (18 nombres aprendidos)
+[  13s]   calendario ESPN F1: 0 partidos (18 nombres aprendidos)
+[  14s]   calendario ESPN N1: 0 partidos (18 nombres aprendidos)
+[  15s]   calendario ESPN P1: 7 partidos (18 nombres aprendidos)
+[  15s]   2026-12-26: 19 partidos
+[  18s]   cuotas Winamax: sin presupuesto hoy para soccer_efl_champ
+[  18s]   cuotas Winamax: sin presupuesto hoy para soccer_epl
+[  18s]   cuotas Winamax: sin presupuesto hoy para basketball_nba
+[  18s]   cuotas Winamax: sin presupuesto hoy para soccer_portugal_primeira_liga
+[  18s]   cuotas Winamax: 0 créditos gastados hoy, quedan ~15.0
+[  18s]   sondeo de mercados Winamax (guardado): soccer_spain_la_liga: Winamax no da mercados extra | soccer_epl: Winamax no da mercados extra | basketball_nba: Winamax no da mercados extra
+[  18s]   cuotas Winamax: 23 partidos con cuotas
+[  18s]   2026-12-27: 4 partidos
+[  18s]   2026-12-28: 3 partidos
+[  19s]   2026-12-29: 17 partidos
+[  19s]   2026-12-30: 8 partidos
+[  19s]   2026-12-31: 3 partidos
+[  19s]   2027-01-01: 16 partidos
+[ 180s]   europa: 624 partidos en el calendario, 0 próximos
+[ 182s]   NBA: 1899 partidos, 49 próximos
+[ 182s]   modelo baloncesto NBA: 33 equipos, 1776 partidos, dispersión margen 15.3, total 19.8
+[1070s]   baloncesto europeo: 3977 partidos, 100 próximos
+[1070s]   modelo baloncesto ABA/ACB/BBL/BCL/BSL/EC/EL/GBL/LBA/LKL/LNB: 158 equipos, 3663 partidos, dispersión margen 12.4, total 17.7
+[1071s]   ATP: 3906 partidos de historial, 0 próximos
+[1072s]   WTA: 6543 partidos de historial, 0 próximos
+[1073s]   CS2: 6568 partidos de historial (0 nuevos)
+[1073s]   CS2: 0 partidos de nivel S/A en los próximos 7 días
+[1074s]   VAL: 3323 partidos de historial (0 nuevos)
+[1075s]   VAL: 0 partidos de nivel S/A en los próximos 7 días
+[1075s]   LOL: 3902 partidos de historial (0 nuevos)
+[1076s]   LOL: 0 partidos de nivel S/A en los próximos 7 días
+[1076s]   partidos ya empezados recuperados de la versión anterior: 3
+[1081s]   fichas de basket europeo, tenis y esports: 76
+[1081s]   fichas: 69 partidos con escudos y estadio, 48 con detalle, 14 clasificaciones
+[1081s]   resultados de ESPN para lo pendiente: 3 de 69
+[1081s]   historial: 44 partidos corregidos, 0 descartados sin resultado
+[1081s]   historial: 202 partidos guardados o actualizados
+[1081s]   resultados recuperados de días anteriores: quedan 42 sin resultado
+[1081s]   resultados guardados para los desafíos: 339
+[1082s] App generada en /home/runner/work/picks-dorados/picks-dorados/web/index.html
+[1082s] [15:57:40] ligas
+[1087s]   europa: 1 cruces sorteados añadidos (365Scores)
+[1090s]   knvb: 8 cruces sorteados añadidos (365Scores)
+[1090s]   copaarg: 32 cruces sorteados añadidos (365Scores)
+[1091s]   libertadores: 22 cruces sorteados añadidos (365Scores)
+[1092s]   sudamericana: 32 cruces sorteados añadidos (365Scores)
+[1104s]   escudos: 414 encontrados en TheSportsDB
+[1105s]   ligas: 44 competiciones con clasificación y calendario
+[1105s]   ranking mundial: 328
+[1105s]   ranking VLR: 129
+[1107s]   ranking mundial: 58
+[1108s]   ranking ATP: 150
+[1108s]   ranking WTA: 150
+[1108s]   posiciones: 146 partidos con la clasificación de sus equipos
+[1108s] App generada en /home/runner/work/picks-dorados/picks-dorados/web/index.html
